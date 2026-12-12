@@ -1,0 +1,18 @@
+# Foundry build output
+out/
+broadcast/
+cache/
+
+# Dependencies (install with `forge install`)
+lib/
+
+# Environment / secrets
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+" instructions">
+Standard Foundry gitignore: ignore build output, dependencies, secrets.
